@@ -1,0 +1,29 @@
+{
+  "niohmod:ExampleTwoAmountPower": {
+    "NAME": "Example 2",
+    "DESCRIPTIONS": [
+      "At the start of your turn, gain #b",
+      " #yStrength and #b",
+      " #yDexterity."
+    ]
+  },
+  "niohmod:ChargingPower": {
+    "NAME": "Charging",
+    "DESCRIPTIONS": [
+      "At the start of your next turn, deal #b",
+      " damage to ALL enemies.",
+      "In #b",
+      " turns, deal #b",
+      " damage to ALL enemies."
+    ]
+  },
+  "niohmod:MusoukenPower": {
+    "NAME": "Musouken",
+    "DESCRIPTIONS": [
+      "At the start of your next turn, deal #b",
+      " damage to #y",
+      ". NL #rBreaks if you play any cards.",
+      " damage. NL #rBreaks if you play any cards."
+    ]
+  }
+}

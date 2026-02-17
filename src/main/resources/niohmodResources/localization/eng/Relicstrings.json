@@ -1,0 +1,16 @@
+{
+  "niohmod:TodoItem": {
+    "NAME": "Guardian Spirit Amulet",
+    "FLAVOR": "A protective charm imbued with the essence of your Guardian Spirit.",
+    "DESCRIPTIONS": [
+      "Your Guardian Spirit watches over you. #b(Currently has no effect.)"
+    ]
+  },
+  "niohmod:KiPulseRelic": {
+    "NAME": "Ki Pulse",
+    "FLAVOR": "The essence of Nioh's martial prowess. Each strike flows into the next.",
+    "DESCRIPTIONS": [
+      "After playing #b3 cards, restore #b1 [E] ."
+    ]
+  }
+}

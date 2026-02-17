@@ -1,0 +1,16 @@
+{
+    "niohmod:TodoItem": {
+        "NAME": "守护灵护符",
+        "FLAVOR": "注入了你的守护灵精华的护身符。",
+        "DESCRIPTIONS": [
+            "你的守护灵守护着你。 #b(目前没有效果。)"
+        ]
+    },
+    "niohmod:KiPulseRelic": {
+        "NAME": "残心",
+        "FLAVOR": "仁王武艺的精髓。每一击都行云流水。",
+        "DESCRIPTIONS": [
+            "每打出 #b3 张卡牌后，回复 #b1 点 [E] 。"
+        ]
+    }
+}

@@ -1,0 +1,29 @@
+{
+    "niohmod:ExampleTwoAmountPower": {
+        "NAME": "示例2",
+        "DESCRIPTIONS": [
+            "在你的回合开始时，获得 #b",
+            " 点 #y力量 和 #b",
+            " 点 #y敏捷。"
+        ]
+    },
+    "niohmod:ChargingPower": {
+        "NAME": "蓄力中",
+        "DESCRIPTIONS": [
+            "在你的下个回合开始时，对所有敌人造成 #b",
+            " 点伤害。",
+            "在 #b",
+            " 个回合后，对所有敌人造成 #b",
+            " 点伤害。"
+        ]
+    },
+    "niohmod:MusoukenPower": {
+        "NAME": "无想剑",
+        "DESCRIPTIONS": [
+            "在你的下个回合开始时，对 #y",
+            " 造成 #b",
+            " 点伤害。 NL #r打出任何卡牌会打断此效果。",
+            " 点伤害。 NL #r打出任何卡牌会打断此效果。"
+        ]
+    }
+}

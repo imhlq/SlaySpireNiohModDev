@@ -1,0 +1,9 @@
+{
+    "niohmod:DemoPotion": {
+        "NAME": "强力演示药水",
+        "DESCRIPTIONS": [
+            "获得 #b",
+            " 点 #y力量。"
+        ]
+    }
+}

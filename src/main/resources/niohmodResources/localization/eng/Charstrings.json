@@ -1,0 +1,13 @@
+{
+  "niohmod:NiohCharacter": {
+    "NAMES": [
+      "Nioh",
+      "the Yokai Slayer"
+    ],
+    "TEXT": [
+      "A master samurai who has conquered countless yokai. Now faces the ultimate challenge: the Spire itself.",
+      "NL You feel an overwhelming presence emanating from the heart of the Spire. Your hand instinctively moves to your blade as ancient ki energy surges through your body. NL ~\"This~ ~foe~ ~is~ ~unlike~ ~any~ ~yokai~ ~I've~ ~faced.~ ~But~ ~I~ ~will~ ~not~ ~falter.\"~",
+      "Wandering through shadowed corridors, you encounter hooded figures performing a dark ritual. As they turn toward you in eerie unison, the tallest extends a pale, clawed hand - reminiscent of yokai you've slain before. NL ~\"Join~ ~us,~ ~warrior,~ ~and~ ~embrace~ ~the~ ~darkness~ ~of~ ~the~ ~Spire.\"~ NL Your blade gleams in response."
+    ]
+  }
+}

@@ -1,0 +1,79 @@
+{
+    "niohmod:Strike": {
+        "NAME": "打击",
+        "DESCRIPTION": "造成 !D! 点伤害。"
+    },
+    "niohmod:Defend": {
+        "NAME": "防御",
+        "DESCRIPTION": "获得 !B! 点格挡。"
+    },
+    "niohmod:ExampleTwoAmountPowerCard": {
+        "NAME": "双数值能力",
+        "DESCRIPTION": "在你的回合开始时，获得 !M! 点力量和 !niohmod:m2! 点敏捷。"
+    },
+    "niohmod:InlinePowerDemo": {
+        "NAME": "内联能力",
+        "DESCRIPTION": "打击造成额外 !M! 点伤害。 NL 在你的回合结束时，获得 !M! 点格挡。",
+        "EXTENDED_DESCRIPTION": [
+            "打击+，格挡+",
+            "#y打击造成额外 #b",
+            " 点伤害。在你的回合结束时，获得 #b",
+            " 点 #y格挡。"
+        ]
+    },
+    "niohmod:SelectCardsPlusCardMods": {
+        "NAME": "酷炫卡牌效果",
+        "DESCRIPTION": "从任意职业的3张费用为0的牌中选择1张。 NL 将其加入你的手牌。 NL 它获得虚无和消耗。",
+        "EXTENDED_DESCRIPTION": [
+            "选择一张卡牌加入你的手牌，并获得虚无和消耗。"
+        ]
+    },
+    "niohmod:EasyXCostDemo": {
+        "NAME": "简易X费用",
+        "DESCRIPTION": "{@@}造成 !D! 点伤害 X{!M!|>0=+!M!} 次。 NL 获得 X{!M!|>0=+!M!} 点力量。 NL 消耗。"
+    },
+    "niohmod:EasyModalChoiceDemo": {
+        "NAME": "简易模态选择",
+        "DESCRIPTION": "选择一项：抽 !M! 张牌或获得 !niohmod:m2! 点力量。",
+        "EXTENDED_DESCRIPTION": [
+            "抽牌",
+            "抽 ",
+            " 张牌。",
+            "力量",
+            "获得 ",
+            " 点力量。"
+        ]
+    },
+    "niohmod:DrawAndShiv": {
+        "NAME": "抽牌和飞刀",
+        "DESCRIPTION": "抽1张牌。 NL 将1张 *飞刀 加入你的手牌。"
+    },
+    "niohmod:TwoTypesOfDamage": {
+        "NAME": "两种伤害值",
+        "DESCRIPTION": "造成 !D! 点伤害。 NL 如果你处于易伤状态，则改为造成 !niohmod:sd! 点伤害。"
+    },
+    "niohmod:StartupBlockCard": {
+        "NAME": "启动和群体",
+        "DESCRIPTION": "对所有敌人造成 !D! 点伤害。 NL 启动：获得 !M! 点格挡。"
+    },
+    "niohmod:MultiCardPreviewAndDrawCallback": {
+        "NAME": "预览和回调",
+        "DESCRIPTION": "{@@}将 *惩戒{!Upgrades!|>0=+} 和 *安全{!Upgrades!|>0=+} 洗入你的抽牌堆。 NL 抽1张牌。 NL 如果是无色牌，对所有敌人造成 !D! 点伤害。"
+    },
+    "niohmod:ChargeAttack": {
+        "NAME": "蓄力打击",
+        "DESCRIPTION": "在 !niohmod:m2! 个回合后，对所有敌人造成 !M! 点伤害。"
+    },
+    "niohmod:Musouken": {
+        "NAME": "无想剑",
+        "DESCRIPTION": "施加无想剑效果。 NL 在你的下个回合开始时，造成 !M! 点伤害。 NL #r本回合打出任何卡牌会打断此效果。"
+    },
+    "niohmod:KiPulse": {
+        "NAME": "残心",
+        "DESCRIPTION": "获得 !M! 点 [E] 。 NL 如果本回合打出过攻击牌，耗能变为0。"
+    },
+    "niohmod:SwordSpirit": {
+        "NAME": "剑气",
+        "DESCRIPTION": "获得 !B! 点格挡。 NL 对所有敌人施加 !M! 层虚弱。"
+    }
+}
